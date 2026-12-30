@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="presentation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#04101F"/>
+      <stop offset="55%"  stop-color="#020611"/>
+      <stop offset="100%" stop-color="#01030A"/>
+    </linearGradient>
+    <linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="-120" y1="230" x2="460" y2="-60">
+      <stop offset="0%"   stop-color="#0A1E3C" stop-opacity="0"/>
+      <stop offset="45%"  stop-color="#3F86D4" stop-opacity="0.70"/>
+      <stop offset="100%" stop-color="#0C2546" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="-60" y1="230" x2="500" y2="-56">
+      <stop offset="0%"   stop-color="#11386B" stop-opacity="0.10"/>
+      <stop offset="45%"  stop-color="#82C5F8"/>
+      <stop offset="75%"  stop-color="#B7DFFF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#17406F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="10" y1="232" x2="540" y2="-54">
+      <stop offset="0%"   stop-color="#7FBDF2" stop-opacity="0"/>
+      <stop offset="45%"  stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#8CC6F7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gf" gradientUnits="userSpaceOnUse" x1="-30" y1="232" x2="522" y2="-56">
+      <stop offset="0%"   stop-color="#01030A" stop-opacity="0"/>
+      <stop offset="45%"  stop-color="#020814" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#01030A" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="bloom" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%"   stop-color="#CBE7FF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#2E6FB8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="void" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%"   stop-color="#01030A" stop-opacity="0.90"/>
+      <stop offset="60%"  stop-color="#01030A" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#01030A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="50%"  stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="b42" x="-45%" y="-45%" width="190%" height="190%"><feGaussianBlur stdDeviation="42"/></filter><filter id="b26" x="-45%" y="-45%" width="190%" height="190%"><feGaussianBlur stdDeviation="26"/></filter><filter id="b14" x="-45%" y="-45%" width="190%" height="190%"><feGaussianBlur stdDeviation="14"/></filter><filter id="b7" x="-45%" y="-45%" width="190%" height="190%"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+    <clipPath id="frame"><rect x="0" y="0" width="1000" height="150" rx="16"/></clipPath>
+    <style>
+      .br { animation: br 10s ease-in-out infinite; }
+      @keyframes br { 0%,100% { opacity:.75 } 50% { opacity:1 } }
+      .t { font-family: Verdana, "DejaVu Sans", Geneva, sans-serif; }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="150" fill="url(#bg)"/>
+    <ellipse cx="250" cy="80" rx="300" ry="150" fill="url(#bloom)"/>
+    <g opacity="0.9">
+      <animateTransform attributeName="transform" type="translate" additive="sum"
+        values="0 0; 14 -8; -7.7 5.6; 0 0" dur="28s" begin="-0s"
+        calcMode="spline" keyTimes="0;0.33;0.66;1"
+        keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" additive="sum"
+        values="-1.2 260 75; 1.2 260 75; -1.2 260 75" dur="48s" begin="-0.0s"
+        calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <path d="M -120 230 C 60 180, 150 120, 210  60 C 260  10, 340 -30, 460 -60" fill="none" stroke="url(#g1)" stroke-width="130" stroke-linecap="round" filter="url(#b42)"/>
+    </g>
+    <g opacity="0.95">
+      <animateTransform attributeName="transform" type="translate" additive="sum"
+        values="0 0; 13 -8; -7.2 5.6; 0 0" dur="27s" begin="-4s"
+        calcMode="spline" keyTimes="0;0.33;0.66;1"
+        keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" additive="sum"
+        values="-1.1 260 75; 1.1 260 75; -1.1 260 75" dur="46s" begin="-5.6s"
+        calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <path d="M  -30 232 C 140 178, 222 114, 278  56 C 328   8, 402 -26, 522 -56" fill="none" stroke="url(#gf)" stroke-width="34" stroke-linecap="round" filter="url(#b14)"/>
+    </g>
+    <g opacity="0.92">
+      <animateTransform attributeName="transform" type="translate" additive="sum"
+        values="0 0; 12 -7; -6.6 4.9; 0 0" dur="24s" begin="-7s"
+        calcMode="spline" keyTimes="0;0.33;0.66;1"
+        keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" additive="sum"
+        values="-1.0 260 75; 1.0 260 75; -1.0 260 75" dur="41s" begin="-9.8s"
+        calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <path d="M  -60 230 C 110 178, 196 116, 254  58 C 304  10, 380 -26, 500 -56" fill="none" stroke="url(#g2)" stroke-width="62" stroke-linecap="round" filter="url(#b26)"/>
+    </g>
+    <g class="br">
+      <g opacity="0.9">
+      <animateTransform attributeName="transform" type="translate" additive="sum"
+        values="0 0; 10 -6; -5.5 4.2; 0 0" dur="21s" begin="-11s"
+        calcMode="spline" keyTimes="0;0.33;0.66;1"
+        keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" additive="sum"
+        values="-0.9 260 75; 0.9 260 75; -0.9 260 75" dur="36s" begin="-15.4s"
+        calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <path d="M   10 232 C 168 176, 246 112, 300  54 C 348   8, 420 -24, 540 -54" fill="none" stroke="url(#g3)" stroke-width="14" stroke-linecap="round" filter="url(#b7)"/>
+    </g>
+      <g opacity="0.35">
+      <animateTransform attributeName="transform" type="translate" additive="sum"
+        values="0 0; 10 -6; -5.5 4.2; 0 0" dur="21s" begin="-11s"
+        calcMode="spline" keyTimes="0;0.33;0.66;1"
+        keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" additive="sum"
+        values="-0.9 260 75; 0.9 260 75; -0.9 260 75" dur="36s" begin="-15.4s"
+        calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <path d="M   10 232 C 168 176, 246 112, 300  54 C 348   8, 420 -24, 540 -54" fill="none" stroke="url(#g3)" stroke-width="38" stroke-linecap="round" filter="url(#b14)"/>
+    </g>
+    </g>
+    <ellipse cx="880" cy="86" rx="400" ry="180" fill="url(#void)"/>
+    <text class="t" x="936" y="72" text-anchor="end" font-size="13" font-weight="bold"
+          letter-spacing="5" fill="#FFFFFF" opacity="0.92">OPEN TO WORK</text>
+    <text class="t" x="936" y="96" text-anchor="end" font-size="9.5"
+          letter-spacing="3.4" fill="#BFE4FF" opacity="0.62">FREELANCE  ·  COLLABORATION  ·  SAY HI</text>
+    <rect width="1000" height="150" filter="url(#grain)" opacity="0.05"/>
+    <rect width="1000" height="150" fill="url(#vig)"/>
+    <rect x="0.75" y="0.75" width="998.5" height="148.5" rx="16" fill="none" stroke="#8FC9FF" stroke-width="1.2" opacity="0.20"/>
+  </g>
+</svg>

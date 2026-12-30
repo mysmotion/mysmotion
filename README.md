@@ -84,12 +84,7 @@ open_to:   freelance  ·  collaboration
 <h2 align="center">S T A T S</h2>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mysmotion&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_title=true&bg_color=060C18&title_color=8FC9FF&icon_color=4E9AE0&text_color=C3D6EC&border_color=15304F&border_radius=12" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=mysmotion&background=060C18&border=15304F&stroke=15304F&ring=8FC9FF&fire=BFE4FF&currStreakNum=FFFFFF&sideNums=C3D6EC&currStreakLabel=8FC9FF&sideLabels=C3D6EC&dates=6E89A8&border_radius=12" alt="Streak" />
-</div>
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mysmotion&layout=compact&langs_count=8&hide_title=true&bg_color=060C18&title_color=8FC9FF&text_color=C3D6EC&border_color=15304F&border_radius=12" alt="Top languages" />
+  <img height="180" src="https://streak-stats.demolab.com?user=mysmotion&background=060C18&border=15304F&stroke=15304F&ring=8FC9FF&fire=BFE4FF&currStreakNum=FFFFFF&sideNums=C3D6EC&currStreakLabel=8FC9FF&sideLabels=C3D6EC&dates=6E89A8&border_radius=12" alt="Contribution streak" />
 </div>
 
 <div align="center">
@@ -101,20 +96,38 @@ open_to:   freelance  ·  collaboration
 <h2 align="center">W O R K</h2>
 
 <div align="center">
-  <a href="https://github.com/mysmotion/al-bahja-restaurant-website">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=mysmotion&repo=al-bahja-restaurant-website&bg_color=060C18&title_color=8FC9FF&icon_color=4E9AE0&text_color=C3D6EC&border_color=15304F&border_radius=12" alt="al-bahja-restaurant-website" />
-  </a>
-  <a href="https://github.com/mysmotion/salam-project">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=mysmotion&repo=salam-project&bg_color=060C18&title_color=8FC9FF&icon_color=4E9AE0&text_color=C3D6EC&border_color=15304F&border_radius=12" alt="salam-project" />
-  </a>
-</div>
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+### Al Bahja — Restaurant Site
 
-<h2 align="center">T R O P H I E S</h2>
+Responsive site for Al Bahja covering the menu,<br/>services and dining experience.
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mysmotion&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="Trophies" />
+<img src="https://img.shields.io/badge/HTML-1D4E8E?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-4E9AE0?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+
+<a href="https://github.com/mysmotion/al-bahja-restaurant-website">
+  <img src="https://img.shields.io/badge/View_repo-060C18?style=for-the-badge&logo=github&logoColor=8FC9FF" alt="View repo" />
+</a>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### Salam Project
+
+<!-- TODO: replace this line with a one-sentence description -->
+A JavaScript project — in progress.
+
+<img src="https://img.shields.io/badge/JavaScript-82C5F8?style=flat-square&logo=javascript&logoColor=03060D" alt="JavaScript" />
+
+<a href="https://github.com/mysmotion/salam-project">
+  <img src="https://img.shields.io/badge/View_repo-060C18?style=for-the-badge&logo=github&logoColor=8FC9FF" alt="View repo" />
+</a>
+
+</td>
+</tr>
+</table>
 </div>
 
 <br/>

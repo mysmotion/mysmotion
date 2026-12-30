@@ -22,6 +22,10 @@ I'm **Marouane Younsi**, also known as **MYS**. I study computer science and eng
 
 <img src="./assets/data.svg" width="100%" alt="JavaScript 47.9%, CSS 35.2%, HTML 16.9%. 3 repositories, 41,273 lines of code, 1.4 MB of source, 1 star. Updated 2026-12-30." />
 
-<br/><br/>
+<h2 align="center">Let's Connect</h2>
+
+<a href="mailto:contactmyswork@gmail.com"><img src="./assets/contact.svg" width="100%" alt="Let's make it move. Open to internships, freelance motion and video, freelance web development and collaborations. Email contactmyswork@gmail.com" /></a>
+
+<p><a href="https://www.linkedin.com/in/marouane-younsi-3588b2280/"><img src="./assets/linkedin.svg" width="50%" alt="LinkedIn: Marouane Younsi" /></a><a href="https://www.behance.net/marouaneyounsi"><img src="./assets/behance.svg" width="50%" alt="Behance: marouaneyounsi" /></a><a href="https://www.instagram.com/mysmotion"><img src="./assets/instagram.svg" width="50%" alt="Instagram: @mysmotion" /></a><a href="https://x.com/myseditor"><img src="./assets/x.svg" width="50%" alt="X: @myseditor" /></a><a href="https://www.tiktok.com/@mysmotionn"><img src="./assets/tiktok.svg" width="50%" alt="TikTok: @mysmotionn" /></a><a href="https://github.com/mysmotion?tab=repositories"><img src="./assets/github.svg" width="50%" alt="GitHub: mysmotion repositories" /></a></p>
 
 <img src="./assets/finale.svg" width="100%" alt="A glowing keyframe held between easing curves. Everything moves." />
